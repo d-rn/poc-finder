@@ -1,0 +1,18 @@
+[
+  {
+    "id": "intel-1",
+    "source": "internal_feed",
+    "observed_at": "2025-12-03T12:00:00Z",
+    "description": "Remote code execution in ExampleApp 2.1 via unauthenticated file upload (CVE-2025-XXXXX)",
+    "cve": "CVE-2025-XXXXX",
+    "product": "ExampleApp 2.1"
+  },
+  {
+    "id": "intel-2",
+    "source": "open_feed",
+    "observed_at": "2025-12-02T08:00:00Z",
+    "description": "SQL Injection in SomeCMS plugin 'fastsearch' <=1.4 (no CVE yet)",
+    "cve": null,
+    "product": "SomeCMS fastsearch <=1.4"
+  }
+]
